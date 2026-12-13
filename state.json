@@ -1,9 +1,6 @@
 {
-  "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.88.167:443#%40v2ray_phoenix": "2026-12-11T05:24:39+00:00",
   "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@51.44.168.5:443#%40v2ray_phoenix": "2026-12-11T12:27:38+00:00",
-  "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@108.130.57.172:443#%40v2ray_phoenix": "2026-12-11T05:24:39+00:00",
   "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.1.129:443#": "2026-12-11T11:53:09+00:00",
-  "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.102.218:443#%40v2ray_phoenix": "2026-12-11T05:24:39+00:00",
   "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.249.66.115:443#%40v2ray_phoenix": "2026-12-11T16:48:39+00:00",
   "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.196.125.99:443#%40ghand_sheken": "2026-12-12T12:50:54+00:00",
   "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.133.222.237:443#%40ghand_sheken": "2026-12-12T12:49:14+00:00",
@@ -42,7 +39,6 @@
   "vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?mode=gun&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=grpc&allowInsecure=0&sni=it.amplik.net#": "2026-12-11T11:53:09+00:00",
   "vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?mode=gun&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=grpc&allowInsecure=0&sni=it.amplik.net#Telegram%": "2026-12-11T11:46:18+00:00",
   "vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@3mcfn.67resserv67.info:443?security=reality&encryption=none&pbk=cJxVAXEwGJq2WGMgSYzVXxBtHO6iPvl9fAfTP2869Sg&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=3mcfn.67resserv67.info&sid=29455a3a790acbd0#": "2026-12-11T11:53:09+00:00",
-  "vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@95.182.89.112:443?security=reality&encryption=none&pbk=kIHkTkaKAznnPmIJvJsyyNmGQTWGC4_PctHYIhOmN24&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mcus.67resserv67.info&sid=29455a3a790acbd0#%40v2ray_phoenix": "2026-12-11T05:24:39+00:00",
   "vless://5cdb2d1d-f01b-46a3-8f53-524750fa704e@trx.koomeh.net:80?security=none&encryption=mlkem768x25519plus.random.0rtt.qiGrrURHoZB7QO595cSzcSsjS0l9LroVHQ58TjnX2zI&host=telewebion.com&headerType=http&type=tcp#": "2026-12-12T18:58:58+00:00",
   "vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%40v2ray_phoenix": "2026-12-12T14:40:43+00:00",
   "vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%40v2ray_phoenix": "2026-12-11T12:27:38+00:00",
